@@ -1,0 +1,15 @@
+{
+  "name": "forest-auto",
+  "version": "0.1.0",
+  "description": "수락산 동막골 자연휴양림 (수락휴) 매월 10일 14:00 자동 예약",
+  "main": "index.js",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.42.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dry": "cross-env DRY_RUN=true node index.js"
+  }
+}
